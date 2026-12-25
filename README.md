@@ -3,6 +3,7 @@ Djurhemmet
 För att köra programmet öppnar man projektet i IntelliJ och startar Main.java.
 Kan inte sätta vikten till 0 kg. Vikten är fortfarande 12 kg.
 Vikten är 12 kg
+Vikten är 14 kg
 Vikten är 5 kg
 Fia skäller
 Ludde skäller
@@ -15,6 +16,7 @@ Lek 3: Ludde leker
 Ludde och Misse
 Antal hundar på hemmet: 2
 Hemmet har plats för 20
+
 
 ## Felsökning
 Ett problem jag stötte på var att jag placerade min for-loop utanför main()-metoden. 
