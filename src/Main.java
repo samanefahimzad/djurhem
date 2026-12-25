@@ -11,6 +11,7 @@ public class Main {
         System.out.println("Vikten är " + ludde.getVikt() + " kg");
 
         ludde.setVikt(14);
+        System.out.println("Vikten är " + ludde.getVikt() + " kg");
 
         System.out.println("Vikten är " + misse.getVikt() + " kg");
 
