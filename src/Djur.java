@@ -15,4 +15,13 @@ public abstract class Djur {
     public int getVikt() {
         return vikt;
     }
+
+    public void setVikt(int nyVikt) {
+        if (nyVikt > 0) {
+            vikt = nyVikt;
+        } else {
+            System.out.println("Kan inte sätta vikten till " + nyVikt
+                    + " kg. Vikten är fortfarande " + vikt + " kg.");
+        }
+    }
 }
