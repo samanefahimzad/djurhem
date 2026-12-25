@@ -24,4 +24,5 @@ public abstract class Djur {
                     + " kg. Vikten är fortfarande " + vikt + " kg.");
         }
     }
+    public abstract void latSig();
 }
